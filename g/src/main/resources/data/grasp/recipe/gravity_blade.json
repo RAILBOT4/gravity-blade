@@ -1,0 +1,3 @@
+{ "type": "minecraft:crafting_shaped", "pattern": [" E ", " N ", " S "],
+  "key": { "E": "minecraft:echo_shard", "N": "minecraft:netherite_sword", "S": "minecraft:nether_star" },
+  "result": { "id": "grasp:gravity_blade" } }
