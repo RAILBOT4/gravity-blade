@@ -1,2 +1,0 @@
-{ "required": true, "package": "dev.grasp.mixin", "compatibilityLevel": "JAVA_21",
-  "mixins": ["NetworkLockMixin", "TeleportLockMixin"], "injectors": { "defaultRequire": 1 } }

@@ -1,2 +1,0 @@
-{ "required": true, "package": "dev.grasp.client.mixin", "compatibilityLevel": "JAVA_21",
-  "client": ["MouseMixin", "KeyboardMixin", "ClientInputMixin"], "injectors": { "defaultRequire": 1 } }
