@@ -5,6 +5,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: unzip the mod
+        run: unzip -q *.zip -d /tmp/mod
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -13,7 +15,8 @@ jobs:
         with:
           gradle-version: '9.9.4'
       - run: gradle build
+        working-directory: /tmp/mod/g
       - uses: actions/upload-artifact@v4
         with:
           name: gravity-blade
-          path: build/libs/*.jar
+          path: /tmp/mod/g/build/libs/*.jar
